@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "scheme": "acme",
+    "plugins": [
+      "expo-router"
+    ],
+    "name": "frontend",
+    "slug": "frontend",
+    "android": {
+      "package": "com.aravindsamiappan.frontend"
+    }
+  }
+}
